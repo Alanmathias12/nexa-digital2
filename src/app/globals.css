@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html { background: #07070d; -webkit-text-size-adjust: 100%; }
+body { @apply bg-ink-950 font-sans text-white antialiased; min-height: 100dvh; }
+::selection { background: rgba(139, 92, 246, .45); }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
